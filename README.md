@@ -5,8 +5,8 @@
 Sèdo est un logiciel de dictée vocale médicale. Vous maintenez une touche, vous parlez, vous relâchez : le texte s'écrit là où se trouve votre curseur, dans votre logiciel métier, votre messagerie ou votre traitement de texte.
 
 - **Tout reste sur votre ordinateur.** La voix est transcrite sur place ; aucun son ni aucun texte n'est envoyé sur Internet.
-- **Vocabulaire médical.** Plus de 44 000 termes, organisés par spécialité, et l'apprentissage de vos propres mots.
-- **Ponctuation dictée.** « virgule », « point », « à la ligne », « nouveau paragraphe », parenthèses.
+- **Vocabulaire médical.** Des dizaines de milliers de termes, médicaments et actes, organisés par spécialité, et l'apprentissage de vos propres mots.
+- **Mise en forme.** Ponctuation dictée, nombres, unités, doses, tensions, sigles.
 
 ## Télécharger
 
@@ -23,65 +23,58 @@ Pour savoir quel Mac vous avez : menu Pomme → « À propos de ce Mac ». Si la
 ## Installer sur Mac
 
 1. Ouvrez le fichier `.dmg` téléchargé et glissez **Sèdo** dans le dossier **Applications**.
-2. Ouvrez Sèdo depuis Applications. Au premier lancement, macOS affiche un avertissement, car l'application n'est pas encore signée auprès d'Apple : allez dans **Réglages Système → Confidentialité et sécurité**, descendez jusqu'au message concernant Sèdo et cliquez sur **Ouvrir quand même**.
-3. Accordez les autorisations demandées : **Microphone**, **Accessibilité** et **Surveillance de l'entrée** (pour la touche de dictée et l'écriture au curseur). Quittez puis relancez Sèdo.
-4. Au premier démarrage, Sèdo télécharge son modèle de reconnaissance vocale (environ 1,6 Go, une seule fois). C'est le seul moment où une connexion Internet est nécessaire.
+2. Ouvrez Sèdo depuis Applications. Au premier lancement, macOS affiche un avertissement, car l'application n'est pas encore signée auprès d'Apple : allez dans **Réglages Système → Confidentialité et sécurité**, descendez jusqu'au message concernant Sèdo et cliquez sur **Ouvrir quand même**. Une seule fois.
+3. Un assistant vous guide pour les autorisations, avec un bouton pour chacune : **Microphone**, **Accessibilité** (écrire au curseur) et **Surveillance de l'entrée** (la touche de dictée). Quittez puis relancez Sèdo après les avoir accordées.
+4. Saisissez votre **numéro RPPS** : Sèdo retrouve votre nom et votre spécialité, et charge les lexiques qui vous concernent. Si le numéro n'est pas trouvé, le bouton « Télécharger l'Annuaire Santé » (fichier public, une ou deux minutes) permet une nouvelle recherche.
+5. Sèdo télécharge ensuite son moteur de reconnaissance (environ 2,5 Go, une seule fois), en arrière-plan : vous pouvez déjà dicter pendant ce temps. Le moteur rapide est pris au lancement suivant. Laissez l'ordinateur connecté à Internet pendant ce premier téléchargement ; ensuite, la dictée ne passe plus jamais par Internet.
 
-Sèdo n'a pas de fenêtre principale : son icône se trouve dans la barre de menus, en haut de l'écran.
+Sèdo n'a pas de fenêtre principale : son icône se trouve dans la barre de menus, en haut de l'écran. Un clic dessus ouvre le panneau.
 
 ## Prise en main
 
-*Pour un premier utilisateur sur Mac. Tout se passe sur votre ordinateur : aucune dictée, aucun texte ne quitte le poste.*
-
 ### Dicter
 
-- Cliquez dans n'importe quel champ de texte (logiciel médical, mail, traitement de texte), **maintenez la touche Option droite (⌥ à droite de la barre d'espace)**, parlez, **relâchez**. Le texte apparaît sous le curseur une seconde plus tard.
-- Parlez à votre rythme habituel, sans détacher les mots. Sèdo a été réglé pour la dictée médicale rapide.
-- **Dictez la ponctuation** : « point », « virgule », « deux points », « à la ligne », « nouveau paragraphe », « point d'interrogation », « ouvrir la parenthèse / fermer la parenthèse », « tiret ». Sans rien dicter, Sèdo met un point à la fin et une majuscule au début.
-- Les nombres, unités et doses s'écrivent seuls : « hémoglobine à dix virgule huit grammes par décilitre » → *hémoglobine à 10,8 g/dL* ; « tension quatorze sur sept » → *14/7* ; « trente-neuf semaines d'aménorrhée » → *39 SA*.
-- Un mot médical mal reconnu ? **Corrigez-le à la main dans le texte** : Sèdo le remarque et vous propose de l'apprendre (bulle « L'apprendre ? »). Une fois appris, il ne se trompe plus. Vous pouvez aussi sélectionner le passage corrigé et appuyer sur **Ctrl + Alt + C**.
+- Cliquez dans un champ de texte, **maintenez la touche Option droite (⌥ à droite de la barre d'espace)**, parlez, **relâchez**. Le texte apparaît sous le curseur moins d'une seconde plus tard.
+- Autres façons de déclencher la dictée (Réglages › Dictée) : **quatre doigts posés** sur le trackpad, ou un **bouton de la souris** (molette, boutons latéraux).
+- **Dictée longue, mains libres** : deux appuis rapides lancent la dictée, un appui la termine. Oubliée, elle s'arrête seule après une minute sans parole.
+- **Dictez la ponctuation** : « point », « virgule », « deux points », « à la ligne », « nouveau paragraphe », « point d'interrogation », « ouvrir la parenthèse / fermer la parenthèse ».
+- Les nombres et les unités s'écrivent seuls : « hémoglobine onze virgule deux grammes par décilitre » → *Hémoglobine 11,2 g/dL* ; « tension treize sur huit » → *Tension 13/8* ; « douze semaines d'aménorrhée plus trois jours » → *12 SA + 3* ; « Doliprane mille un à deux comprimés » → *Doliprane 1000, 1 à 2 comprimés*. Dans le doute sur un nombre, Sèdo garde les mots dictés plutôt que d'écrire un chiffre faux.
 
-### Les trois pièges du début
+### Corriger une fois, ne plus corriger
 
-1. **Rien ne s'affiche ?** Vérifiez que le curseur clignote bien dans un champ de texte avant d'appuyer ; que le micro n'est pas pris par une autre application (visioconférence, autre dictée) ; et qu'aucune **bulle de compte rendu** n'est restée ouverte (voir ci-dessous). Le bouton **« Dernières dictées… »** du panneau montre ce que Sèdo a entendu et ce qu'il a inséré.
-2. **Un mot seul ou un mot très court** peut passer inaperçu : préférez une phrase, même brève.
-3. **Relâchez la touche après le dernier mot**, pas pendant : Sèdo attend une demi-seconde de silence pour fermer la dictée.
+Un mot médical mal reconnu ? **Corrigez-le à la main dans le texte** : quelques secondes plus tard, Sèdo propose de l'apprendre. Une correction faite deux fois est apprise toute seule ; un nom de patient ou un nombre ne l'est jamais. Panneau › **« Corrections à apprendre… »** : ce qui attend, et ce qui a été appris récemment, avec « Annuler ».
 
-### Comptes rendus types (pour les comptes rendus répétitifs)
+### Comptes rendus types
 
-- Dites **seulement** « compte rendu type césarienne » (ou « CRO césarienne », « consultation de néphrologie »…) : une **bulle** s'ouvre, qui liste les rubriques à dicter et celles déjà remplies.
-- Dictez ensuite rubrique par rubrique, en plusieurs fois si vous voulez : « anesthésiste docteur Martin », « poids trois mille deux cent cinquante grammes », « pertes sanguines cinq cents »… La bulle coche au fur et à mesure.
-- Dites **« terminé »** (ou cliquez le bouton de la bulle) : le compte rendu complet, mis en forme, est collé sous le curseur.
-- **Important** : tant que la bulle est ouverte, toute dictée est ajoutée au compte rendu et *rien n'est collé* (une notification vous le rappelle). Pour dicter autre chose, fermez la bulle avec sa croix.
-- Vos propres trames (Réglages › Gabarits) se créent à partir d'un de vos comptes rendus existants.
+1. Commencez la dictée par **« compte rendu type »** suivi de son nom : « Compte rendu type césarienne… ». Ces mots, et eux seuls, ouvrent un compte rendu type.
+2. Un panneau s'ouvre et se remplit pendant que vous parlez. Annoncez chaque rubrique (« indication… », « Apgar… », « poids de naissance… »).
+3. Ce qui manque ou paraît douteux apparaît en orange « à vérifier ». Pour une rubrique absente, dites sa valeur : « Transfusion zéro » plutôt que « pas de transfusion ».
+4. Cliquez sur **Valider** : la dictée s'arrête et le compte rendu est collé. Rien n'est collé sans votre validation.
 
-### Reformuler une phrase hésitante
+Vos propres trames : Réglages › Gabarits › « Nouveau compte rendu type », à partir d'un de vos comptes rendus (texte collé ou document Word).
 
-Sélectionnez le passage et appuyez sur **Ctrl + Alt + F** (ou menu de l'icône › *Reformuler la sélection*). Sèdo retire les hésitations, répétitions et faux départs, corrige les accords, et vous montre l'original à côté de la proposition : vous retouchez, puis **Remplacer**. Rien n'est jamais remplacé sans votre clic, et les nombres, côtés, négations et termes médicaux sont vérifiés. Le premier appel télécharge le modèle de langage (une fois, environ 1 Go).
+### Correspondants et signature
 
-### Pour que Sèdo apprenne votre voix (dix minutes, à faire une fois)
-
-Menu de l'icône › **Réglages › Dictée › « Lecture d'entraînement »** : lisez le texte proposé à voix haute (cochez « Lecture longue (10 min) » pour le meilleur résultat). Sèdo mesure ses erreurs sur votre voix et apprend les mots qu'il a mal entendus. Le rapport reste sur votre Mac.
+- Réglages › **Correspondants** : choisissez une ville, un établissement ou un département. Après « docteur » ou « professeur », le nom d'un confrère est écrit comme dans l'Annuaire Santé.
+- Dictez « Bien cordialement, Docteur » suivi de votre nom et de votre prénom : Sèdo écrit votre signature telle qu'elle figure dans votre profil.
 
 ### Raccourcis
 
 | Action | Raccourci |
 |---|---|
 | Dicter (maintenir) | Option droite |
-| Dictée longue, mains libres | Deux appuis rapides sur Option droite ; un appui pour terminer |
+| Dictée longue, mains libres | Deux appuis rapides ; un appui pour terminer |
+| Apprendre le mot sélectionné | Ctrl + Alt + A |
 | Relire la sélection corrigée | Ctrl + Alt + C |
-| Reformuler la sélection | Ctrl + Alt + F |
-| Apprendre un mot | Ctrl + Alt + A |
 | Annuler la dictée en cours | Échap |
 
-Les raccourcis Ctrl + Alt + D / L / M / K choisissent le style (phrase courte, texte long, mail, courrier).
+### Un problème ?
 
-### Signaler un problème
+- Le bouton **« Dernières dictées… »** du panneau montre ce que Sèdo a entendu et ce qu'il a écrit.
+- Panneau › **« Envoyer un rapport à l'équipe Sèdo… »** : décrivez ce qui s'est passé en une phrase, choisissez votre messagerie, relisez et envoyez. Le rapport ne contient aucune donnée de patient (version, machine, réglages, délais) ; vos dernières dictées ne sont jointes que si vous cochez la case, après les avoir relues.
 
-Panneau › **« Signaler un problème… »** : décrivez ce qui s'est passé en une phrase, cochez si vous voulez joindre les trois dernières dictées (elles s'affichent pour que vous les relisiez : données de patients possibles), puis « Préparer le courriel ». Un message s'ouvre dans Mail, le rapport est joint (version, machine, réglages, sans donnée de patient) ; relisez et envoyez.
-
-*Sèdo est en développement actif : cette page est mise à jour à chaque version. Version du document : 0.5.179.*
+*Sèdo est en développement actif : cette page est mise à jour à chaque version. Version du document : 0.5.603.*
 
 ## Confidentialité
 
-Sèdo ne collecte rien. Vos dictées, votre profil et votre vocabulaire personnel restent dans un dossier de votre ordinateur.
+Sèdo ne collecte rien. Vos dictées, votre profil et votre vocabulaire personnel restent dans un dossier de votre ordinateur. La case « Garder mes dictées sur cet ordinateur » (décochée par défaut) conserve vos dictées six mois pour mesurer la reconnaissance ; le bouton « Effacer » supprime tout.
