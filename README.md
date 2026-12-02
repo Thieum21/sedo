@@ -30,12 +30,20 @@ Pour savoir quel Mac vous avez : menu Pomme → « À propos de ce Mac ». Si la
 
 Sèdo n'a pas de fenêtre principale : son icône se trouve dans la barre de menus, en haut de l'écran. Un clic dessus ouvre le panneau.
 
+Le guide illustré **« Découvrir Sèdo »** est dans le fichier `.dmg`, à côté de l'application, et joint à chaque version sur la [page des versions](https://github.com/Thieum21/sedo/releases/latest) (`Decouvrir-Sedo.html`, à ouvrir dans votre navigateur).
+
+## Mettre à jour
+
+À partir de la version 0.5.612, Sèdo vérifie une fois par jour si une nouvelle version est publiée. Si c'est le cas, une notification apparaît et le menu de l'icône propose **« Nouvelle version … disponible — Télécharger… »**. Téléchargez le `.dmg`, glissez Sèdo dans Applications en choisissant **Remplacer**, puis relancez-le. Votre profil, vos mots appris, vos comptes rendus types et vos réglages sont conservés. Rien ne s'installe tout seul, et la vérification n'envoie aucune donnée (Réglages › Avancé pour la couper ou la faire à la demande).
+
+Version plus ancienne : téléchargez une fois la dernière version avec le lien ci-dessus ; les suivantes vous seront annoncées.
+
 ## Prise en main
 
 ### Dicter
 
 - Cliquez dans un champ de texte, **maintenez la touche Option droite (⌥ à droite de la barre d'espace)**, parlez, **relâchez**. Le texte apparaît sous le curseur moins d'une seconde plus tard.
-- Autres façons de déclencher la dictée (Réglages › Dictée) : **quatre doigts posés** sur le trackpad, ou un **bouton de la souris** (molette, boutons latéraux).
+- Autres façons de déclencher la dictée (Réglages › Dictée) : **quatre doigts posés** sur le trackpad, un **bouton de la souris** (molette, boutons latéraux), ou le bouton d'un **micro de dictée** (Philips SpeechMike et autres, version 0.5.612 et suivantes) : « Choisir le bouton… », appuyez trois ou quatre fois sur le bouton voulu, puis choisissez « un appui démarre, un appui termine » ou « maintenir pendant la dictée ».
 - **Dictée longue, mains libres** : deux appuis rapides lancent la dictée, un appui la termine. Oubliée, elle s'arrête seule après une minute sans parole.
 - **Dictez la ponctuation** : « point », « virgule », « deux points », « à la ligne », « nouveau paragraphe », « point d'interrogation », « ouvrir la parenthèse / fermer la parenthèse ».
 - Les nombres et les unités s'écrivent seuls : « hémoglobine onze virgule deux grammes par décilitre » → *Hémoglobine 11,2 g/dL* ; « tension treize sur huit » → *Tension 13/8* ; « douze semaines d'aménorrhée plus trois jours » → *12 SA + 3* ; « Doliprane mille un à deux comprimés » → *Doliprane 1000, 1 à 2 comprimés*. Dans le doute sur un nombre, Sèdo garde les mots dictés plutôt que d'écrire un chiffre faux.
@@ -71,9 +79,9 @@ Vos propres trames : Réglages › Gabarits › « Nouveau compte rendu type »,
 ### Un problème ?
 
 - Le bouton **« Dernières dictées… »** du panneau montre ce que Sèdo a entendu et ce qu'il a écrit.
-- Panneau › **« Envoyer un rapport à l'équipe Sèdo… »** : décrivez ce qui s'est passé en une phrase, choisissez votre messagerie, relisez et envoyez. Le rapport ne contient aucune donnée de patient (version, machine, réglages, délais) ; vos dernières dictées ne sont jointes que si vous cochez la case, après les avoir relues.
+- Panneau › **« Envoyer un rapport à l'équipe Sèdo… »** : décrivez ce qui s'est passé en une phrase, choisissez votre messagerie, relisez et envoyez. Le rapport contient la version, la machine, les réglages et les délais ; depuis la version 0.5.612, il peut joindre aussi les chiffres de vos dictées et les petits passages que vous avez corrigés (quelques mots), que vous relisez et décochez un par un — jamais une dictée entière, un compte rendu type, un nom ni le son. « Voir tout ce qui part » montre le contenu exact.
 
-*Sèdo est en développement actif : cette page est mise à jour à chaque version. Version du document : 0.5.603.*
+*Sèdo est en développement actif : cette page est mise à jour à chaque version. Version du document : 0.5.612.*
 
 ## Confidentialité
 
